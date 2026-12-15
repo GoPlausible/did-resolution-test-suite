@@ -158,7 +158,7 @@
     <section class="informative" id="conformance-testing-results">
       <h2> Conformance Testing Results </h2>
       <p>
-        These tests were run on <time>30 November 2026 at 3:38 pm UTC</time>
+        These tests were run on <time>15 December 2026 at 11:20 am UTC</time>
       </p>
       <section class="informative" id="Key">
         <h3>Key</h3>
@@ -275,7 +275,7 @@
                     </div>
                   </td>
               </tr>
-              <tr class="confirmed">
+              <tr class="at-risk">
                 <!--This is the name of the test-->
                 <td class="subtest">
                     <a href="https://w3c.github.io/did-resolution/#bindings-https">All conforming DID resolvers MUST implement the GET version of the HTTPS binding</a>
@@ -361,21 +361,36 @@
                       </div>
                     </template>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:54:11)</pre>
+                        </details>
                       </div>
                     </div>
                     <!-- the result for each DID method, swapped in by the filter -->
                     <template data-method="">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:54:11)</pre>
+                        </details>
                       </div>
                     </template>
-                    <template data-method="did:btcr2" data-state="passed">
-                      <div class= "highlight-on-hover">✓</div>
+                    <template data-method="did:btcr2" data-state="failed">
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <span class="err hide">did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</span>
                       </div>
                     </template>
                   </td>
@@ -398,7 +413,7 @@
                     </template>
                   </td>
               </tr>
-              <tr class="confirmed">
+              <tr class="at-risk">
                 <!--This is the name of the test-->
                 <td class="subtest">
                     <a href="https://w3c.github.io/did-resolution/#bindings-https">If Accept is application/did-resolution, HTTP body MUST contain a DID resolution result</a>
@@ -482,21 +497,34 @@
                       </div>
                     </template>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:67:11)</pre>
+                        </details>
                       </div>
                     </div>
                     <!-- the result for each DID method, swapped in by the filter -->
                     <template data-method="">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:67:11)</pre>
+                        </details>
                       </div>
                     </template>
-                    <template data-method="did:btcr2" data-state="passed">
-                      <div class= "highlight-on-hover">✓</div>
+                    <template data-method="did:btcr2" data-state="failed">
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <span class="err hide">did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</span>
                       </div>
                     </template>
                   </td>
@@ -519,7 +547,7 @@
                     </template>
                   </td>
               </tr>
-              <tr class="confirmed">
+              <tr class="at-risk">
                 <!--This is the name of the test-->
                 <td class="subtest">
                     <a href="https://w3c.github.io/did-resolution/#bindings-https">If function is successful and returns a didDocument, HTTP response status code MUST be 200</a>
@@ -601,21 +629,34 @@
                       </div>
                     </template>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:80:11)</pre>
+                        </details>
                       </div>
                     </div>
                     <!-- the result for each DID method, swapped in by the filter -->
                     <template data-method="">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:80:11)</pre>
+                        </details>
                       </div>
                     </template>
-                    <template data-method="did:btcr2" data-state="passed">
-                      <div class= "highlight-on-hover">✓</div>
+                    <template data-method="did:btcr2" data-state="failed">
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <span class="err hide">did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</span>
                       </div>
                     </template>
                   </td>
@@ -638,7 +679,7 @@
                     </template>
                   </td>
               </tr>
-              <tr class="confirmed">
+              <tr class="at-risk">
                 <!--This is the name of the test-->
                 <td class="subtest">
                     <a href="https://w3c.github.io/did-resolution/#bindings-https">HTTP response MUST contain a Content-Type header whose value MUST equal contentType in didResolutionMetadata</a>
@@ -720,21 +761,34 @@
                       </div>
                     </template>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:94:11)</pre>
+                        </details>
                       </div>
                     </div>
                     <!-- the result for each DID method, swapped in by the filter -->
                     <template data-method="">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:94:11)</pre>
+                        </details>
                       </div>
                     </template>
-                    <template data-method="did:btcr2" data-state="passed">
-                      <div class= "highlight-on-hover">✓</div>
+                    <template data-method="did:btcr2" data-state="failed">
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <span class="err hide">did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</span>
                       </div>
                     </template>
                   </td>
@@ -757,7 +811,7 @@
                     </template>
                   </td>
               </tr>
-              <tr class="confirmed">
+              <tr class="at-risk">
                 <!--This is the name of the test-->
                 <td class="subtest">
                     <a href="https://w3c.github.io/did-resolution/#bindings-https">HTTP response body MUST contain the didDocument result of the DID resolution function</a>
@@ -839,21 +893,34 @@
                       </div>
                     </template>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:117:11)</pre>
+                        </details>
                       </div>
                     </div>
                     <!-- the result for each DID method, swapped in by the filter -->
                     <template data-method="">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:117:11)</pre>
+                        </details>
                       </div>
                     </template>
-                    <template data-method="did:btcr2" data-state="passed">
-                      <div class= "highlight-on-hover">✓</div>
+                    <template data-method="did:btcr2" data-state="failed">
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <span class="err hide">did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</span>
                       </div>
                     </template>
                   </td>
@@ -876,7 +943,7 @@
                     </template>
                   </td>
               </tr>
-              <tr class="confirmed">
+              <tr class="at-risk">
                 <!--This is the name of the test-->
                 <td class="subtest">
                     <a href="https://w3c.github.io/did-resolution/#bindings-https">If Accept is set to a DID representation media type, response body MUST contain only the didDocument (not the full resolution result)</a>
@@ -943,21 +1010,36 @@
                       </div>
                     </template>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:134:11)</pre>
+                        </details>
                       </div>
                     </div>
                     <!-- the result for each DID method, swapped in by the filter -->
                     <template data-method="">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:134:11)</pre>
+                        </details>
                       </div>
                     </template>
-                    <template data-method="did:btcr2" data-state="passed">
-                      <div class= "highlight-on-hover">✓</div>
+                    <template data-method="did:btcr2" data-state="failed">
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <span class="err hide">did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</span>
                       </div>
                     </template>
                   </td>
@@ -982,7 +1064,7 @@
                     </template>
                   </td>
               </tr>
-              <tr class="confirmed">
+              <tr class="at-risk">
                 <!--This is the name of the test-->
                 <td class="subtest">
                     <a href="https://w3c.github.io/did-resolution/#bindings-https">GET binding: resolver MUST accept URL-encoded DIDs (required because clients MUST URL-encode when resolution options other than accept are provided)</a>
@@ -1068,21 +1150,36 @@
                       </div>
                     </template>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:160:11)</pre>
+                        </details>
                       </div>
                     </div>
                     <!-- the result for each DID method, swapped in by the filter -->
                     <template data-method="">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:160:11)</pre>
+                        </details>
                       </div>
                     </template>
-                    <template data-method="did:btcr2" data-state="passed">
-                      <div class= "highlight-on-hover">✓</div>
+                    <template data-method="did:btcr2" data-state="failed">
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <span class="err hide">did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</span>
                       </div>
                     </template>
                   </td>
@@ -1131,10 +1228,18 @@
                       </div>
                     </div>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>fetch failed</summary>
+                          <pre>TypeError: fetch failed
+                          at node:internal/deps/undici/undici:15456:13
+                          at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+                          at async cachedFetch (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:84:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:179:22)</pre>
+                        </details>
                       </div>
                     </div>
                   </td>
@@ -1172,10 +1277,18 @@
                       </div>
                     </div>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>fetch failed</summary>
+                          <pre>TypeError: fetch failed
+                          at node:internal/deps/undici/undici:15456:13
+                          at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+                          at async cachedFetch (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:84:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:179:22)</pre>
+                        </details>
                       </div>
                     </div>
                   </td>
@@ -1213,10 +1326,18 @@
                       </div>
                     </div>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>fetch failed</summary>
+                          <pre>TypeError: fetch failed
+                          at node:internal/deps/undici/undici:15456:13
+                          at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+                          at async cachedFetch (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:84:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:191:20)</pre>
+                        </details>
                       </div>
                     </div>
                   </td>
@@ -1228,7 +1349,7 @@
                     </div>
                   </td>
               </tr>
-              <tr class="confirmed">
+              <tr class="at-risk">
                 <!--This is the name of the test-->
                 <td class="subtest">
                     <a href="https://w3c.github.io/did-resolution/#bindings-https">NOT_FOUND error MUST map to HTTP status 404</a>
@@ -1304,21 +1425,36 @@
                       </div>
                     </template>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:200:11)</pre>
+                        </details>
                       </div>
                     </div>
                     <!-- the result for each DID method, swapped in by the filter -->
                     <template data-method="">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:200:11)</pre>
+                        </details>
                       </div>
                     </template>
-                    <template data-method="did:btcr2" data-state="passed">
-                      <div class= "highlight-on-hover">✓</div>
+                    <template data-method="did:btcr2" data-state="failed">
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <span class="err hide">did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</span>
                       </div>
                     </template>
                   </td>
@@ -1552,7 +1688,7 @@
                     </div>
                   </td>
               </tr>
-              <tr class="confirmed">
+              <tr class="at-risk">
                 <!--This is the name of the test-->
                 <td class="subtest">
                     <a href="https://w3c.github.io/did-resolution/#types:~:text&#x3D;All%20conforming%20DID%20resolvers%20MUST%20implement%20the%20DID%20resolution%20function%20for%20at%20least%20one%20DID%20method">All conformant DID resolvers MUST implement the DID resolution function for at least one DID method</a>
@@ -1634,21 +1770,34 @@
                       </div>
                     </template>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js:40:11)</pre>
+                        </details>
                       </div>
                     </div>
                     <!-- the result for each DID method, swapped in by the filter -->
                     <template data-method="">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js:40:11)</pre>
+                        </details>
                       </div>
                     </template>
-                    <template data-method="did:btcr2" data-state="passed">
-                      <div class= "highlight-on-hover">✓</div>
+                    <template data-method="did:btcr2" data-state="failed">
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <span class="err hide">did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</span>
                       </div>
                     </template>
                   </td>
@@ -1671,7 +1820,7 @@
                     </template>
                   </td>
               </tr>
-              <tr class="confirmed">
+              <tr class="at-risk">
                 <!--This is the name of the test-->
                 <td class="subtest">
                     <a href="https://w3c.github.io/did-resolution/#types:~:text&#x3D;A%20metadata%20structure%20consisting%20of%20values%20relating%20to%20the%20results%20of%20the%20DID%20resolution%20process.%20This%20structure%20is%20REQUIRED">The didResolutionMetadata structure is REQUIRED.</a>
@@ -1753,21 +1902,34 @@
                       </div>
                     </template>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js:54:13)</pre>
+                        </details>
                       </div>
                     </div>
                     <!-- the result for each DID method, swapped in by the filter -->
                     <template data-method="">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js:54:13)</pre>
+                        </details>
                       </div>
                     </template>
-                    <template data-method="did:btcr2" data-state="passed">
-                      <div class= "highlight-on-hover">✓</div>
+                    <template data-method="did:btcr2" data-state="failed">
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <span class="err hide">did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</span>
                       </div>
                     </template>
                   </td>
@@ -1790,7 +1952,7 @@
                     </template>
                   </td>
               </tr>
-              <tr class="confirmed">
+              <tr class="at-risk">
                 <!--This is the name of the test-->
                 <td class="subtest">
                     <a href="https://w3c.github.io/did-resolution/#types:~:text&#x3D;If%20the%20resolution%20is%20successful%2C%20this%20MUST%20be%20a%20DID%20document%20that%20is%20capable%20of%20being%20represented%20in%20one%20of%20the%20conformant%20representations%20of%20the%20Decentralized%20Identifiers%20(DIDs)%20v1.0%20specification">If resolution is successful, the didDocument MUST be a conformant DID document</a>
@@ -1872,21 +2034,34 @@
                       </div>
                     </template>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js:65:11)</pre>
+                        </details>
                       </div>
                     </div>
                     <!-- the result for each DID method, swapped in by the filter -->
                     <template data-method="">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js:65:11)</pre>
+                        </details>
                       </div>
                     </template>
-                    <template data-method="did:btcr2" data-state="passed">
-                      <div class= "highlight-on-hover">✓</div>
+                    <template data-method="did:btcr2" data-state="failed">
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <span class="err hide">did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</span>
                       </div>
                     </template>
                   </td>
@@ -1909,7 +2084,7 @@
                     </template>
                   </td>
               </tr>
-              <tr class="confirmed">
+              <tr class="at-risk">
                 <!--This is the name of the test-->
                 <td class="subtest">
                     <a href="https://w3c.github.io/did-resolution/#types:~:text&#x3D;The%20value%20of%20id%20in%20the%20resolved%20DID%20document%20MUST%20be%20string%20equal%20to%20the%20DID%20that%20was%20resolved.">The value of id in the resolved DID document MUST match the DID that was resolved</a>
@@ -1991,21 +2166,34 @@
                       </div>
                     </template>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js:77:11)</pre>
+                        </details>
                       </div>
                     </div>
                     <!-- the result for each DID method, swapped in by the filter -->
                     <template data-method="">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js:77:11)</pre>
+                        </details>
                       </div>
                     </template>
-                    <template data-method="did:btcr2" data-state="passed">
-                      <div class= "highlight-on-hover">✓</div>
+                    <template data-method="did:btcr2" data-state="failed">
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <span class="err hide">did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</span>
                       </div>
                     </template>
                   </td>
@@ -2028,7 +2216,7 @@
                     </template>
                   </td>
               </tr>
-              <tr class="confirmed">
+              <tr class="at-risk">
                 <!--This is the name of the test-->
                 <td class="subtest">
                     <a href="https://w3c.github.io/did-resolution/#did-resolution-options:~:text&#x3D;If%20the%20resolution%20is%20successful%2C%20this%20MUST%20be%20a%20metadata%20structure">If the resolution is successful, the &#x60;didDocumentMetadata&#x60; MUST be a metadata structure</a>
@@ -2110,21 +2298,34 @@
                       </div>
                     </template>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js:89:11)</pre>
+                        </details>
                       </div>
                     </div>
                     <!-- the result for each DID method, swapped in by the filter -->
                     <template data-method="">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js:89:11)</pre>
+                        </details>
                       </div>
                     </template>
-                    <template data-method="did:btcr2" data-state="passed">
-                      <div class= "highlight-on-hover">✓</div>
+                    <template data-method="did:btcr2" data-state="failed">
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <span class="err hide">did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</span>
                       </div>
                     </template>
                   </td>
@@ -2243,21 +2444,36 @@
                       </div>
                     </template>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js:107:11)</pre>
+                        </details>
                       </div>
                     </div>
                     <!-- the result for each DID method, swapped in by the filter -->
                     <template data-method="">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js:107:11)</pre>
+                        </details>
                       </div>
                     </template>
-                    <template data-method="did:btcr2" data-state="passed">
-                      <div class= "highlight-on-hover">✓</div>
+                    <template data-method="did:btcr2" data-state="failed">
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <span class="err hide">did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</span>
                       </div>
                     </template>
                   </td>
@@ -2295,7 +2511,7 @@
                     </template>
                   </td>
               </tr>
-              <tr class="confirmed">
+              <tr class="at-risk">
                 <!--This is the name of the test-->
                 <td class="subtest">
                     <a href="https://w3c.github.io/did-resolution/#types:~:text&#x3D;Validate%20that%20the%20input%20DID%20conforms%20to%20the%20did%20rule%20of%20the%20DID%20Syntax.%20If%20not%2C%20the%20DID%20resolver%20MUST%20return%20the%20following%20result%3A">The did input MUST be a conformant DID; otherwise produces an INVALID_DID error and conformant resolution result</a>
@@ -2329,10 +2545,18 @@
                       </div>
                     </div>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>fetch failed</summary>
+                          <pre>TypeError: fetch failed
+                          at node:internal/deps/undici/undici:15456:13
+                          at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+                          at async cachedFetch (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:84:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:179:22)</pre>
+                        </details>
                       </div>
                     </div>
                   </td>
@@ -2364,10 +2588,18 @@
                       </div>
                     </div>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>fetch failed</summary>
+                          <pre>TypeError: fetch failed
+                          at node:internal/deps/undici/undici:15456:13
+                          at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+                          at async cachedFetch (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:84:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:179:22)</pre>
+                        </details>
                       </div>
                     </div>
                   </td>
@@ -2404,10 +2636,18 @@
                       </div>
                     </div>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>fetch failed</summary>
+                          <pre>TypeError: fetch failed
+                          at node:internal/deps/undici/undici:15456:13
+                          at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+                          at async cachedFetch (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:84:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:179:22)</pre>
+                        </details>
                       </div>
                     </div>
                   </td>
@@ -2419,7 +2659,7 @@
                     </div>
                   </td>
               </tr>
-              <tr class="confirmed">
+              <tr class="at-risk">
                 <!--This is the name of the test-->
                 <td class="subtest">
                     <a href="https://w3c.github.io/did-resolution/#types:~:text&#x3D;Determine%20whether%20the%20DID%20method%20of%20the%20input%20DID%20is%20supported%20by%20the%20DID%20resolver%20that%20implements%20this%20algorithm.%20If%20not%2C%20the%20DID%20resolver%20MUST%20return%20the%20following%20result%3A">If the DID method is not supported, produces a METHOD_NOT_SUPPORTED error and conformant resolution result</a>
@@ -2453,10 +2693,18 @@
                       </div>
                     </div>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>fetch failed</summary>
+                          <pre>TypeError: fetch failed
+                          at node:internal/deps/undici/undici:15456:13
+                          at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+                          at async cachedFetch (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:84:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/10-bindings.js:191:20)</pre>
+                        </details>
                       </div>
                     </div>
                   </td>
@@ -2468,7 +2716,7 @@
                     </div>
                   </td>
               </tr>
-              <tr class="confirmed">
+              <tr class="at-risk">
                 <!--This is the name of the test-->
                 <td class="subtest">
                     <a href="https://w3c.github.io/did-resolution/#types:~:text&#x3D;does%20not%20exist%2C%20return%20the%20following%20result%3A">If the DID does not exist, produces a NOT_FOUND error and conformant resolution result</a>
@@ -2544,21 +2792,34 @@
                       </div>
                     </template>
                   </td>
-                  <td class="passed not-optional highlight-on-hover text-center" data-state="passed">
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
                     <div class="cell-result">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js:179:11)</pre>
+                        </details>
                       </div>
                     </div>
                     <!-- the result for each DID method, swapped in by the filter -->
                     <template data-method="">
-                      <div class= "highlight-on-hover">✓</div>
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <details class="err hide">
+                          <summary>did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</summary>
+                          <pre>Error: did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed
+                          at forEachTestCase (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/helpers.js:59:11)
+                          at async Context.&lt;anonymous&gt; (file:///home/runner/work/did-resolution-test-suite/did-resolution-test-suite/tests/4-did-resolution.js:179:11)</pre>
+                        </details>
                       </div>
                     </template>
-                    <template data-method="did:btcr2" data-state="passed">
-                      <div class= "highlight-on-hover">✓</div>
+                    <template data-method="did:btcr2" data-state="failed">
+                      <div class= "highlight-on-hover">❌</div>
                       <div class="relative-pos">
+                        <span class="err hide">did:btcr2:k1qqphzydl2apenfzenkm8lcs4cnxz4nryeetpvhqwlgs6k0ul8p95u8q5tzlsv: fetch failed</span>
                       </div>
                     </template>
                   </td>
@@ -2771,6 +3032,118 @@
               <tr class="at-risk">
                 <!--This is the name of the test-->
                 <td class="subtest">
+                    <a href="https://w3c.github.io/did-resolution/#bindings-https">All conforming DID resolvers MUST implement the GET version of the HTTPS binding</a>
+                </td>
+                <!--These contain if the test passed, failed, or was skipped-->
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
+                    <div class="cell-result">
+                      <div class= "highlight-on-hover">❌</div>
+                      <div class="relative-pos">
+                      </div>
+                    </div>
+                  </td>
+              </tr>
+              <tr class="at-risk">
+                <!--This is the name of the test-->
+                <td class="subtest">
+                    <a href="https://w3c.github.io/did-resolution/#bindings-https">If Accept is application/did-resolution, HTTP body MUST contain a DID resolution result</a>
+                </td>
+                <!--These contain if the test passed, failed, or was skipped-->
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
+                    <div class="cell-result">
+                      <div class= "highlight-on-hover">❌</div>
+                      <div class="relative-pos">
+                      </div>
+                    </div>
+                  </td>
+              </tr>
+              <tr class="at-risk">
+                <!--This is the name of the test-->
+                <td class="subtest">
+                    <a href="https://w3c.github.io/did-resolution/#bindings-https">If function is successful and returns a didDocument, HTTP response status code MUST be 200</a>
+                </td>
+                <!--These contain if the test passed, failed, or was skipped-->
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
+                    <div class="cell-result">
+                      <div class= "highlight-on-hover">❌</div>
+                      <div class="relative-pos">
+                      </div>
+                    </div>
+                  </td>
+              </tr>
+              <tr class="at-risk">
+                <!--This is the name of the test-->
+                <td class="subtest">
+                    <a href="https://w3c.github.io/did-resolution/#bindings-https">HTTP response MUST contain a Content-Type header whose value MUST equal contentType in didResolutionMetadata</a>
+                </td>
+                <!--These contain if the test passed, failed, or was skipped-->
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
+                    <div class="cell-result">
+                      <div class= "highlight-on-hover">❌</div>
+                      <div class="relative-pos">
+                      </div>
+                    </div>
+                  </td>
+              </tr>
+              <tr class="at-risk">
+                <!--This is the name of the test-->
+                <td class="subtest">
+                    <a href="https://w3c.github.io/did-resolution/#bindings-https">HTTP response body MUST contain the didDocument result of the DID resolution function</a>
+                </td>
+                <!--These contain if the test passed, failed, or was skipped-->
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
+                    <div class="cell-result">
+                      <div class= "highlight-on-hover">❌</div>
+                      <div class="relative-pos">
+                      </div>
+                    </div>
+                  </td>
+              </tr>
+              <tr class="at-risk">
+                <!--This is the name of the test-->
+                <td class="subtest">
+                    <a href="https://w3c.github.io/did-resolution/#bindings-https">If Accept is set to a DID representation media type, response body MUST contain only the didDocument (not the full resolution result)</a>
+                </td>
+                <!--These contain if the test passed, failed, or was skipped-->
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
+                    <div class="cell-result">
+                      <div class= "highlight-on-hover">❌</div>
+                      <div class="relative-pos">
+                      </div>
+                    </div>
+                  </td>
+              </tr>
+              <tr class="at-risk">
+                <!--This is the name of the test-->
+                <td class="subtest">
+                    <a href="https://w3c.github.io/did-resolution/#bindings-https">GET binding: resolver MUST accept URL-encoded DIDs (required because clients MUST URL-encode when resolution options other than accept are provided)</a>
+                </td>
+                <!--These contain if the test passed, failed, or was skipped-->
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
+                    <div class="cell-result">
+                      <div class= "highlight-on-hover">❌</div>
+                      <div class="relative-pos">
+                      </div>
+                    </div>
+                  </td>
+              </tr>
+              <tr class="at-risk">
+                <!--This is the name of the test-->
+                <td class="subtest">
+                    <a href="https://w3c.github.io/did-resolution/#bindings-https">NOT_FOUND error MUST map to HTTP status 404</a>
+                </td>
+                <!--These contain if the test passed, failed, or was skipped-->
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
+                    <div class="cell-result">
+                      <div class= "highlight-on-hover">❌</div>
+                      <div class="relative-pos">
+                      </div>
+                    </div>
+                  </td>
+              </tr>
+              <tr class="at-risk">
+                <!--This is the name of the test-->
+                <td class="subtest">
                     <a href="https://w3c.github.io/did-resolution/#bindings-https">If deactivated metadata property is true, HTTP response status MUST be 410</a>
                 </td>
                 <!--These contain if the test passed, failed, or was skipped-->
@@ -2785,7 +3158,119 @@
               <tr class="at-risk">
                 <!--This is the name of the test-->
                 <td class="subtest">
+                    <a href="https://w3c.github.io/did-resolution/#types:~:text&#x3D;All%20conforming%20DID%20resolvers%20MUST%20implement%20the%20DID%20resolution%20function%20for%20at%20least%20one%20DID%20method">All conformant DID resolvers MUST implement the DID resolution function for at least one DID method</a>
+                </td>
+                <!--These contain if the test passed, failed, or was skipped-->
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
+                    <div class="cell-result">
+                      <div class= "highlight-on-hover">❌</div>
+                      <div class="relative-pos">
+                      </div>
+                    </div>
+                  </td>
+              </tr>
+              <tr class="at-risk">
+                <!--This is the name of the test-->
+                <td class="subtest">
+                    <a href="https://w3c.github.io/did-resolution/#types:~:text&#x3D;A%20metadata%20structure%20consisting%20of%20values%20relating%20to%20the%20results%20of%20the%20DID%20resolution%20process.%20This%20structure%20is%20REQUIRED">The didResolutionMetadata structure is REQUIRED.</a>
+                </td>
+                <!--These contain if the test passed, failed, or was skipped-->
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
+                    <div class="cell-result">
+                      <div class= "highlight-on-hover">❌</div>
+                      <div class="relative-pos">
+                      </div>
+                    </div>
+                  </td>
+              </tr>
+              <tr class="at-risk">
+                <!--This is the name of the test-->
+                <td class="subtest">
+                    <a href="https://w3c.github.io/did-resolution/#types:~:text&#x3D;If%20the%20resolution%20is%20successful%2C%20this%20MUST%20be%20a%20DID%20document%20that%20is%20capable%20of%20being%20represented%20in%20one%20of%20the%20conformant%20representations%20of%20the%20Decentralized%20Identifiers%20(DIDs)%20v1.0%20specification">If resolution is successful, the didDocument MUST be a conformant DID document</a>
+                </td>
+                <!--These contain if the test passed, failed, or was skipped-->
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
+                    <div class="cell-result">
+                      <div class= "highlight-on-hover">❌</div>
+                      <div class="relative-pos">
+                      </div>
+                    </div>
+                  </td>
+              </tr>
+              <tr class="at-risk">
+                <!--This is the name of the test-->
+                <td class="subtest">
+                    <a href="https://w3c.github.io/did-resolution/#types:~:text&#x3D;The%20value%20of%20id%20in%20the%20resolved%20DID%20document%20MUST%20be%20string%20equal%20to%20the%20DID%20that%20was%20resolved.">The value of id in the resolved DID document MUST match the DID that was resolved</a>
+                </td>
+                <!--These contain if the test passed, failed, or was skipped-->
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
+                    <div class="cell-result">
+                      <div class= "highlight-on-hover">❌</div>
+                      <div class="relative-pos">
+                      </div>
+                    </div>
+                  </td>
+              </tr>
+              <tr class="at-risk">
+                <!--This is the name of the test-->
+                <td class="subtest">
+                    <a href="https://w3c.github.io/did-resolution/#did-resolution-options:~:text&#x3D;If%20the%20resolution%20is%20successful%2C%20this%20MUST%20be%20a%20metadata%20structure">If the resolution is successful, the &#x60;didDocumentMetadata&#x60; MUST be a metadata structure</a>
+                </td>
+                <!--These contain if the test passed, failed, or was skipped-->
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
+                    <div class="cell-result">
+                      <div class= "highlight-on-hover">❌</div>
+                      <div class="relative-pos">
+                      </div>
+                    </div>
+                  </td>
+              </tr>
+              <tr class="at-risk">
+                <!--This is the name of the test-->
+                <td class="subtest">
                     <a href="https://w3c.github.io/did-resolution/#types:~:text&#x3D;are%20valid.%20If%20not%2C%20the%20DID%20resolver%20MUST%20return%20the%20following%20result%3A">If the resolution options are invalid, produces an INVALID_OPTIONS (or FEATURE_NOT_SUPPORTED) error and conformant resolution result</a>
+                </td>
+                <!--These contain if the test passed, failed, or was skipped-->
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
+                    <div class="cell-result">
+                      <div class= "highlight-on-hover">❌</div>
+                      <div class="relative-pos">
+                      </div>
+                    </div>
+                  </td>
+              </tr>
+              <tr class="at-risk">
+                <!--This is the name of the test-->
+                <td class="subtest">
+                    <a href="https://w3c.github.io/did-resolution/#types:~:text&#x3D;Validate%20that%20the%20input%20DID%20conforms%20to%20the%20did%20rule%20of%20the%20DID%20Syntax.%20If%20not%2C%20the%20DID%20resolver%20MUST%20return%20the%20following%20result%3A">The did input MUST be a conformant DID; otherwise produces an INVALID_DID error and conformant resolution result</a>
+                </td>
+                <!--These contain if the test passed, failed, or was skipped-->
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
+                    <div class="cell-result">
+                      <div class= "highlight-on-hover">❌</div>
+                      <div class="relative-pos">
+                      </div>
+                    </div>
+                  </td>
+              </tr>
+              <tr class="at-risk">
+                <!--This is the name of the test-->
+                <td class="subtest">
+                    <a href="https://w3c.github.io/did-resolution/#types:~:text&#x3D;Determine%20whether%20the%20DID%20method%20of%20the%20input%20DID%20is%20supported%20by%20the%20DID%20resolver%20that%20implements%20this%20algorithm.%20If%20not%2C%20the%20DID%20resolver%20MUST%20return%20the%20following%20result%3A">If the DID method is not supported, produces a METHOD_NOT_SUPPORTED error and conformant resolution result</a>
+                </td>
+                <!--These contain if the test passed, failed, or was skipped-->
+                  <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
+                    <div class="cell-result">
+                      <div class= "highlight-on-hover">❌</div>
+                      <div class="relative-pos">
+                      </div>
+                    </div>
+                  </td>
+              </tr>
+              <tr class="at-risk">
+                <!--This is the name of the test-->
+                <td class="subtest">
+                    <a href="https://w3c.github.io/did-resolution/#types:~:text&#x3D;does%20not%20exist%2C%20return%20the%20following%20result%3A">If the DID does not exist, produces a NOT_FOUND error and conformant resolution result</a>
                 </td>
                 <!--These contain if the test passed, failed, or was skipped-->
                   <td class="failed not-optional highlight-on-hover text-center" data-state="failed">
